@@ -1,0 +1,47 @@
+[
+  {
+    "id": "244f91b8-0a39-433d-88bd-401730becf65",
+    "title": "Abai Zholy",
+    "author": "Mukhtar Auezov",
+    "year": 1942,
+    "isRead": true,
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "79111dcb-0cf5-4fdc-9346-83fa08618f88",
+    "title": "The Book of Words",
+    "author": "Abai Qunanbaiuly",
+    "year": 1933,
+    "isRead": true,
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "2fb60693-70a0-4560-a3cf-696a93a427b6",
+    "title": "Nomads",
+    "author": "Ilyas Esenberlin",
+    "year": 1976,
+    "isRead": false,
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "5e73b3db-e650-4ca8-83b3-572d1b6a816a",
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "isRead": true,
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "b4efc5c7-f82f-4452-ab81-d0f5756ab4b9",
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "year": 1945,
+    "isRead": false,
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  }
+]
